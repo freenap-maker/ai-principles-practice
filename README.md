@@ -19,6 +19,8 @@
 | `실습편/pencil.py` | 연필 값 AI, 손잡이마다 손실 구하기 | 없음 |
 | `실습편/graph.py` | 손실 골짜기를 그림으로 저장하기 | matplotlib |
 | `실습편/digits.py` | 손글씨 숫자를 맞히는 신경망 학습시키기 | matplotlib, scikit-learn, torch |
+| `실습편/customers.py` | 실습편 2. 비슷한 고객끼리 묶고 그림으로 저장하기 | numpy, matplotlib, scikit-learn |
+| `실습편/maze.py` | 실습편 2. 미로의 길을 스스로 익히기 | numpy |
 
 ## 강의별 코드
 
@@ -47,7 +49,7 @@ python3 -m venv .venv
 새 환경을 선택하겠느냐는 알림이 뜨면 `예`를 누릅니다. 알림을 놓쳤다면 VS Code를 껐다가 다시 엽니다. 새 터미널을 열어 줄 앞에 `(.venv)`가 보이면 한 줄을 더 적습니다.
 
 ```
-python -m pip install matplotlib scikit-learn torch
+python -m pip install numpy matplotlib scikit-learn torch
 ```
 
 ## 막혔을 때
